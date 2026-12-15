@@ -9,6 +9,13 @@
 
 **Public-source intelligence · Optional Tor proxy · Indicator extraction · Deduplication · Alerts**
 
+
+## Original team-project demonstration
+
+<p align="center"><a href="https://github.com/user-attachments/assets/d627117c-b599-4b57-834a-d9bb4155cfcd"><img src="https://github.com/user-attachments/assets/d627117c-b599-4b57-834a-d9bb4155cfcd" width="100%" alt="OSINT Alarm team project demo GIF"></a></p>
+
+<sub>Source: <a href="https://github.com/suhyeon514/OSINT_Alarm">OSINT_Alarm shared project</a> · <a href="https://github.com/suhyeon514/OSINT_Alarm/tree/rasasoe">rasasoe branch</a>. Footage from the related team implementation, not a standalone DOTAS test.</sub>
+
 ## Project purpose
 
 Threat sources have inconsistent formats and repeated items. DOTAS experiments with **collecting public index/OSINT documents, extracting email/domain IOC candidates, suppressing duplicates, and routing observations to CSV/Telegram outputs**.
