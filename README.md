@@ -9,6 +9,13 @@
 
 **OSINT · Tor(선택) · IOC 추출 · 중복 제거 · Telegram 알림**
 
+
+## 공동 프로젝트 실제 시연
+
+<p align="center"><a href="https://github.com/user-attachments/assets/d627117c-b599-4b57-834a-d9bb4155cfcd"><img src="https://github.com/user-attachments/assets/d627117c-b599-4b57-834a-d9bb4155cfcd" width="100%" alt="OSINT Alarm 공동 프로젝트 실제 시연 GIF"></a></p>
+
+<sub>출처: <a href="https://github.com/suhyeon514/OSINT_Alarm">OSINT_Alarm 공동 프로젝트</a> · <a href="https://github.com/suhyeon514/OSINT_Alarm/tree/rasasoe">rasasoe 작업 브랜치</a>. 연계 팀 구현의 시연 영상이며 DOTAS 단독 실행 검증과 구분합니다.</sub>
+
 ## 왜 만들었나
 
 다양한 공개 위협 정보에서 보안 관련 지표를 찾아도 **소스별 형식이 다르고 같은 알림이 반복**되면 실제로 확인하기 어렵습니다. DOTAS는 공개 인덱스·OSINT 문서를 수집해 이메일·도메인 등의 IOC를 추출하고, 중복을 제거해 알림 흐름으로 연결하는 실험 프로젝트입니다.
